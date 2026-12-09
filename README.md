@@ -4,14 +4,15 @@
 
 ## 📌 About Me
 - 💡 I'm **Vamshi Krishna**, a **Full Stack Developer** and **Data Science** practitioner from Hyderabad, pursuing a B.Tech in Computer Science at **Lovely Professional University**.
-- 🚀 I build end-to-end **MERN stack** applications, predictive **Machine Learning** solutions with **Python & FastAPI**, and **AI-powered tools** using LLMs, RAG pipelines, and workflow automation.
-- 🏆 **Inspire Manak Science Fair Awardee** (Top 100 in India) · Focused on shipping practical software that solves real-world problems.
+- 🚀 I build end-to-end **MERN stack** applications, predictive **Machine Learning** & **Big Data (PySpark/Hadoop)** solutions with **Python & FastAPI**, and **AI-powered tools** using LLMs, RAG pipelines, and workflow automation.
+- 🏆 **Inspire MANAK Science Fair Awardee** (Top 100 in India) · Focused on shipping practical software that solves real-world problems.
+- 🌐 **Portfolio:** [vamshi-krishna-portfolio-seven.vercel.app](https://vamshi-krishna-portfolio-seven.vercel.app/)
 
 ## 🚀 Featured Projects
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | [**Telangana Mandi Forecast**](https://telangana-mandi-forecast.vercel.app/) | Crop price forecasting & sell-time advisory platform for farmers | `Python` · `FastAPI` · `Scikit-learn` · `React` · `Leaflet` |
-| [**SIDAS (Disaster Watch)**](https://south-india-disaster-watch-and-alert-system-sidas.vercel.app/) | South India real-time flood risk prediction & alert system | `React` · `Node.js` · `Express` · `FastAPI` · `Supabase` |
+| [**SIDAS (Disaster Watch)**](https://south-india-disaster-watch-and-alert-system-sidas.vercel.app/) | South India real-time flood & multi-hazard prediction and alert system | `React` · `Node.js` · `Express` · `FastAPI` · `Supabase` |
 | [**Pencraft AI**](https://pencraftai.netlify.app/) | AI writing & image generation assistant for LinkedIn content | `React` · `Vite` · `Gemini API` · `n8n` |
 | [**ChatRiz**](https://github.com/vamshikrishnavalle-star/ChatRiz-An-AI-Chat-Agent-Integrated-with-LLM-) | 24/7 LLM-integrated customer & Telegram chat agent | `Gemini API` · `n8n` · `Supabase` · `Telegram` |
 
@@ -33,7 +34,7 @@
 
 ### Programming Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,cpp,c&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,c&theme=dark" alt="Languages" />
 </p>
 
 ### Frontend & Backend
@@ -44,6 +45,7 @@
 ### Data Science, Databases & Automation
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,sklearn&theme=dark" alt="Databases & ML" />
+  <img src="https://cdn.simpleicons.org/apachespark/E25A1C" alt="Apache Spark" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/n8n/FF6584" alt="n8n" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" width="48" height="48" />
 </p>
@@ -55,15 +57,19 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/vamshikrishnavalle/" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" />
+  <a href="https://vamshi-krishna-portfolio-seven.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-D63428?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;
+  <a href="https://www.linkedin.com/in/vamshikrishnavalle/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
   <a href="mailto:vamshikrishnavalle@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" />
+    <img src="https://img.shields.io/badge/Gmail-Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
 
 <p align="center">
-  <sub>Vamshi Krishna · Built with GitHub Markdown</sub>
+  <sub>Vamshi Krishna · <a href="https://vamshi-krishna-portfolio-seven.vercel.app/">Portfolio</a></sub>
 </p>
