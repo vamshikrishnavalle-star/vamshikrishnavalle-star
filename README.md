@@ -14,7 +14,7 @@
 | [**Telangana Mandi Forecast**](https://telangana-mandi-forecast.vercel.app/) | Crop price forecasting & sell-time advisory platform for farmers | `Python` · `FastAPI` · `Scikit-learn` · `React` · `Leaflet` |
 | [**SIDAS (Disaster Watch)**](https://south-india-disaster-watch-and-alert-system-sidas.vercel.app/) | South India real-time flood & multi-hazard prediction and alert system | `React` · `Node.js` · `Express` · `FastAPI` · `Supabase` |
 | [**Pencraft AI**](https://pencraftai.netlify.app/) | AI writing & image generation assistant for LinkedIn content | `React` · `Vite` · `Gemini API` · `n8n` |
-| [**ChatRiz**](https://github.com/vamshikrishnavalle-star/ChatRiz-An-AI-Chat-Agent-Integrated-with-LLM-) | 24/7 LLM-integrated customer & Telegram chat agent | `Gemini API` · `n8n` · `Supabase` · `Telegram` |
+| [**Mana Illu Constructions & Properties**](https://mana-illu-constructions-properties.vercel.app/) | Responsive commercial real-estate & property showcase platform with lead-gen forms | `React` · `Tailwind CSS` · `Vite` · `Vercel` |
 
 ## 📊 GitHub Stats & Activity
 <p align="center">
