@@ -1,57 +1,69 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Vamshi Krishna</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" /> I'm Vamshi Krishna</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️I'm **Vamshi Krishna**, a **Full Stack Developer** and **Data Science** practitioner from Hyderabad, pursuing a B.Tech in Computer Science at Lovely Professional University. I build end-to-end **MERN stack** applications, predictive **Machine Learning** solutions with **Python & FastAPI**, and **AI-powered tools** using LLMs, RAG pipelines, and workflow automation — focused on shipping practical software that solves real-world problems.</em>
+- 💡 I'm **Vamshi Krishna**, a **Full Stack Developer** and **Data Science** practitioner from Hyderabad, pursuing a B.Tech in Computer Science at **Lovely Professional University**.
+- 🚀 I build end-to-end **MERN stack** applications, predictive **Machine Learning** solutions with **Python & FastAPI**, and **AI-powered tools** using LLMs, RAG pipelines, and workflow automation.
+- 🏆 **Inspire Manak Science Fair Awardee** (Top 100 in India) · Focused on shipping practical software that solves real-world problems.
 
-## 📊 GitHub Stats & Trophies
+## 🚀 Featured Projects
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**Telangana Mandi Forecast**](https://telangana-mandi-forecast.vercel.app/) | Crop price forecasting & sell-time advisory platform for farmers | `Python` · `FastAPI` · `Scikit-learn` · `React` · `Leaflet` |
+| [**SIDAS (Disaster Watch)**](https://south-india-disaster-watch-and-alert-system-sidas.vercel.app/) | South India real-time flood risk prediction & alert system | `React` · `Node.js` · `Express` · `FastAPI` · `Supabase` |
+| [**Pencraft AI**](https://pencraftai.netlify.app/) | AI writing & image generation assistant for LinkedIn content | `React` · `Vite` · `Gemini API` · `n8n` |
+| [**ChatRiz**](https://github.com/vamshikrishnavalle-star/ChatRiz-An-AI-Chat-Agent-Integrated-with-LLM-) | 24/7 LLM-integrated customer & Telegram chat agent | `Gemini API` · `n8n` · `Supabase` · `Telegram` |
+
+## 📊 GitHub Stats & Activity
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vamshikrishnavalle-star"><img src="https://www.gitskins.com/api/section/stats?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" alt="vamshikrishnavalle-star's GitHub Stats" width="49%" /></a>
+  <img src="https://www.gitskins.com/api/section/stats?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" alt="vamshikrishnavalle-star's GitHub Stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=vamshikrishnavalle-star&theme=nightowl&hide_border=true&cache_seconds=86400" alt="vamshikrishnavalle-star's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" alt="Vamshi Krishna's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" alt="vamshikrishnavalle-star's Activity Graph" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" alt="vamshikrishnavalle-star's Activity Graph" width="90%" />
 </p>
 
 ## 🛠️ Languages & Tools
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+### Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,cpp,c&theme=dark" alt="Languages" />
+</p>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+### Frontend & Backend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs,express,fastapi,vite&theme=dark" alt="Frontend & Backend" />
+</p>
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+### Data Science, Databases & Automation
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,sklearn&theme=dark" alt="Databases & ML" />
+  <img src="https://cdn.simpleicons.org/n8n/FF6584" alt="n8n" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" width="48" height="48" />
+</p>
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+### Tools & Platforms
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&theme=dark" alt="Tools" />
+</p>
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vamshikrishnavalle/" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:vamshikrishnavalle@gmail.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" />
+  </a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Vamshi Krishna · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vamshikrishnavalle-star">GitSkins</a></sub></p>
+<p align="center">
+  <sub>Vamshi Krishna · Built with GitHub Markdown</sub>
+</p>
