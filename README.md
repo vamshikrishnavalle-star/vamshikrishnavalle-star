@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️I'm **Vamshi Krishna**, a **Full Stack Developer** and **Data Science** practitioner from Hyderabad, pursuing a B.Tech in Computer Science at Lovely Professional University. I build end-to-end **MERN stack** applications, predictive **Machine Learning** solutions with **Python & FastAPI**, and **AI-powered tools** using LLMs, RAG pipelines, and workflow automation — focused on shipping practical software that solves real-world problems.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
