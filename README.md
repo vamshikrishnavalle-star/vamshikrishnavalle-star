@@ -1,4 +1,4 @@
-<h1 align="center">Hey,I'm Vamshi Krishna<img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" /></h1>
+<h1 align="center">Hey, I'm Vamshi Krishna <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" /></h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
@@ -13,7 +13,8 @@
 | :--- | :--- | :--- |
 | [**Telangana Mandi Forecast**](https://telangana-mandi-forecast.vercel.app/) | Crop price forecasting & sell-time advisory platform for farmers | `Python` · `FastAPI` · `Scikit-learn` · `React` · `Leaflet` |
 | [**SIDAS (Disaster Watch)**](https://south-india-disaster-watch-and-alert-system-sidas.vercel.app/) | South India real-time flood & multi-hazard prediction and alert system | `React` · `Node.js` · `Express` · `FastAPI` · `Supabase` |
-| [**Pencraft AI**](https://pencraftai.netlify.app/) | AI writing & image generation assistant for LinkedIn content | `React` · `Vite` · `Gemini API` · `n8n` |
+| [**Gyanpeeth**](https://gyanpeeth-two.vercel.app/) | Full-stack AI educational & knowledge platform with Mapbox/D3 visualizations, Upstash Redis caching, and Gemini AI | `React 19` · `TypeScript` · `PostgreSQL` · `Redis` · `Firebase` · `Neo4j` · `Gemini API` · `Mapbox GL` |
+| [**Pencraft AI**](https://pencraft-ai-latest.vercel.app/) | AI writing & image generation assistant for LinkedIn content | `React` · `Vite` · `Gemini API` · `n8n` |
 | [**Mana Illu Constructions & Properties**](https://mana-illu-constructions-properties.vercel.app/) | Responsive commercial real-estate & property showcase platform with lead-gen forms | `React` · `Tailwind CSS` · `Vite` · `Vercel` |
 
 ## 📊 GitHub Stats & Activity
@@ -44,8 +45,9 @@
 
 ### Data Science, Databases & Automation
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,sklearn&theme=dark" alt="Databases & ML" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,firebase,supabase,sklearn&theme=dark" alt="Databases & ML" />
   <img src="https://cdn.simpleicons.org/apachespark/E25A1C" alt="Apache Spark" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/neo4j/4581C3" alt="Neo4j" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/n8n/FF6584" alt="n8n" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" width="48" height="48" />
 </p>
