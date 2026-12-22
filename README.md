@@ -6,25 +6,29 @@
 - 💡 I'm **Vamshi Krishna**, a **Full Stack Developer** and **Data Science** practitioner from Hyderabad, pursuing a B.Tech in Computer Science at **Lovely Professional University**.
 - 🚀 I build end-to-end **MERN stack** applications, predictive **Machine Learning** & **Big Data (PySpark/Hadoop)** solutions with **Python & FastAPI**, and **AI-powered tools** using LLMs, RAG pipelines, and workflow automation.
 - 🏆 **Inspire MANAK Science Fair Awardee** (Top 100 in India) · Focused on shipping practical software that solves real-world problems.
-- 🌐 **Portfolio:** [vamshi-krishna-portfolio-seven.vercel.app](https://vamshi-krishna-portfolio-seven.vercel.app/)
+- 🌐 **Portfolio:** <a href="https://vamshi-krishna-portfolio-seven.vercel.app/" target="_blank" rel="noopener noreferrer">vamshi-krishna-portfolio-seven.vercel.app</a>
 
 ## 🚀 Featured Projects
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Telangana Mandi Forecast**](https://telangana-mandi-forecast.vercel.app/) | Crop price forecasting & sell-time advisory platform for farmers | `Python` · `FastAPI` · `Scikit-learn` · `React` · `Leaflet` |
-| [**SIDAS (Disaster Watch)**](https://south-india-disaster-watch-and-alert-system-sidas.vercel.app/) | South India real-time flood & multi-hazard prediction and alert system | `React` · `Node.js` · `Express` · `FastAPI` · `Supabase` |
-| [**Gyanpeeth**](https://gyanpeeth-two.vercel.app/) | Full-stack AI educational & knowledge platform with Mapbox/D3 visualizations, Upstash Redis caching, and Gemini AI | `React 19` · `TypeScript` · `PostgreSQL` · `Redis` · `Firebase` · `Neo4j` · `Gemini API` · `Mapbox GL` |
-| [**Pencraft AI**](https://pencraft-ai-latest.vercel.app/) | AI writing & image generation assistant for LinkedIn content | `React` · `Vite` · `Gemini API` · `n8n` |
-| [**Mana Illu Constructions & Properties**](https://mana-illu-constructions-properties.vercel.app/) | Responsive commercial real-estate & property showcase platform with lead-gen forms | `React` · `Tailwind CSS` · `Vite` · `Vercel` |
+| <a href="https://telangana-mandi-forecast.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Telangana Mandi Forecast</strong></a> | Crop price forecasting & sell-time advisory platform for farmers | `Python` · `FastAPI` · `Scikit-learn` · `React` · `Leaflet` |
+| <a href="https://south-india-disaster-watch-and-alert-system-sidas.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>SIDAS (Disaster Watch)</strong></a> | South India real-time flood & multi-hazard prediction and alert system | `React` · `Node.js` · `Express` · `FastAPI` · `Supabase` |
+| <a href="https://gyanpeeth-two.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Gyanpeeth</strong></a> | Full-stack AI educational & knowledge platform with Mapbox/D3 visualizations, Upstash Redis caching, and Gemini AI | `React 19` · `TypeScript` · `PostgreSQL` · `Redis` · `Firebase` · `Neo4j` · `Gemini API` · `Mapbox GL` |
+| <a href="https://pencraft-ai-latest.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Pencraft AI</strong></a> | AI writing & image generation assistant for LinkedIn content | `React` · `Vite` · `Gemini API` · `n8n` |
+| <a href="https://mana-illu-constructions-properties.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Mana Illu Constructions & Properties</strong></a> | Responsive commercial real-estate & property showcase platform with lead-gen forms | `React` · `Tailwind CSS` · `Vite` · `Vercel` |
 
-## 📊 GitHub Stats & Activity
+## 📊 GitHub Stats
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" alt="vamshikrishnavalle-star's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=vamshikrishnavalle-star&theme=nightowl&hide_border=true&cache_seconds=86400" alt="vamshikrishnavalle-star's GitHub Streak" width="49%" />
+  <img src="https://www.gitskins.com/api/section/stats?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" alt="vamshikrishnavalle-star's GitHub Stats" width="85%" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://www.gitskins.com/api/section/stack?username=vamshikrishnavalle-star&theme=github-dark&mode=dark" alt="Top Languages" width="85%" />
+</p>
+
+## 🔥 Contribution Streak & Activity
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=vamshikrishnavalle-star&theme=nightowl&hide_border=true&cache_seconds=86400" alt="vamshikrishnavalle-star's GitHub Streak" width="75%" />
 </p>
 
 <p align="center">
@@ -59,19 +63,19 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://vamshi-krishna-portfolio-seven.vercel.app/" target="_blank">
+  <a href="https://vamshi-krishna-portfolio-seven.vercel.app/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-Visit_Site-D63428?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/vamshikrishnavalle/" target="_blank">
+  <a href="https://www.linkedin.com/in/vamshikrishnavalle/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:vamshikrishnavalle@gmail.com" target="_blank">
+  <a href="mailto:vamshikrishnavalle@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Gmail-Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
 
 <p align="center">
-  <sub>Vamshi Krishna · <a href="https://vamshi-krishna-portfolio-seven.vercel.app/">Portfolio</a></sub>
+  <sub>Vamshi Krishna · <a href="https://vamshi-krishna-portfolio-seven.vercel.app/" target="_blank" rel="noopener noreferrer">Portfolio</a></sub>
 </p>
